@@ -1,22 +1,13 @@
-## Hello, I'm Daniel 👋🏼
+## Hi, I'm Daniel 👋🏼
 
-- 👨🏼‍💻 iOS Developer
-- 🔭 I’m currently working on a stocks portolio app
-- 🌱 I’m currently learning stock chart calculation 
-- 👯 I’m looking to collaborate on iOS projects
-- ⚡️ Fun fact: Spaghetto is the signular form of Spaghetti
+I design, build and ship iOS apps.
 
-<!--
-**Hebrasco/Hebrasco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+  <a href="https://daniel-bedrich.dev/projects/bloom"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/bloom-dark.png"><img src="icons/bloom-light.png" width="80" height="80" alt="Bloom" title="Bloom"></picture></a>&nbsp;&nbsp;
+  <a href="https://daniel-bedrich.dev/projects/columna"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/columna-dark.png"><img src="icons/columna-light.png" width="80" height="80" alt="Columna" title="Columna"></picture></a>&nbsp;&nbsp;
+  <a href="https://daniel-bedrich.dev/projects/insters"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/insters-dark.png"><img src="icons/insters-light.png" width="80" height="80" alt="insters" title="insters"></picture></a>&nbsp;&nbsp;
+  <a href="https://daniel-bedrich.dev/projects/finance-plan"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/finance-plan-dark.png"><img src="icons/finance-plan-light.png" width="80" height="80" alt="Fixkosten &amp; Budgetplaner" title="Fixkosten &amp; Budgetplaner"></picture></a>&nbsp;&nbsp;
+  <a href="https://daniel-bedrich.dev/projects/invest-calc"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/invest-calc-dark.png"><img src="icons/invest-calc-light.png" width="80" height="80" alt="Investment Rechner" title="Investment Rechner"></picture></a>&nbsp;&nbsp;
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Experience, projects and contact: **[daniel-bedrich.dev](https://daniel-bedrich.dev)**
