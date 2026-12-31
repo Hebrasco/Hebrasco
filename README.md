@@ -1,6 +1,6 @@
 ## Hi, I'm Daniel 👋🏼
 
-I design, build and ship iOS apps.
+I design, build and ship iOS and macOS apps.
 
 <p>
   <a href="https://daniel-bedrich.dev/projects/bloom"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/bloom-dark.png"><img src="icons/bloom-light.png" width="80" height="80" alt="Bloom" title="Bloom"></picture></a>&nbsp;&nbsp;
